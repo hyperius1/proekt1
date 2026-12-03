@@ -1,0 +1,20 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        
+        {
+            "type": "chrome",
+            "request": "launch",
+            "name": "Открыть в Chrome",
+            "url": "file:///home/hyperius/bootstrap/ingex.html",
+            "webRoot": "${workspaceFolder}"
+        },
+        {
+            "type": "msedge",
+            "request": "launch",
+            "name": "Открыть в Edge",
+            "url": "file:///home/hyperius/bootstrap/ingex.html",
+            "webRoot": "${workspaceFolder}"
+        }
+    ]
+}
