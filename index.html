@@ -3,219 +3,177 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-   <link rel="stylesheet" href="bootstrap.min.css">
-   <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="bootstrap.min.css">
+  <link rel="stylesheet" href="style.css">
   <title>Document</title>
 </head>
 <body>
-  <header>
-    <div>
-    <h2 class="text-starttext-md-start">Urban Decor</h2>
-    <nav class="nav">
-  <a class="nav-link" href="#">Search</a>
-  <a class="nav-link" href="#">Account</a>
-  <a class="nav-link" href="#">Cart(0)</a>
-</nav>
+  <div class="container">
+   <header>
+  <nav class="navbar md:navbar-expand custom-navbar">
+    <div class="container d-flex justify-content-center align-items-center">
+      <a class="navbar-brand fw-bold text-white fs-4" href="#">Creative</a>
+
+      <button class="btn-icon navbar-toggler text-white" type="button" data-bs-toggle="drawer" data-bs-target="#navbarDrawer" aria-controls="navbarDrawer" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon" aria-hidden="true"></span>
+      </button>
+
+      <dialog class="drawer drawer-end" id="navbarDrawer" aria-labelledby="navbarDrawerLabel">
+        <div class="drawer-header">
+          <h5 class="drawer-title" id="navbarDrawerLabel">Menu</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="drawer" aria-label="Close"></button>
+        </div>
+        <div class="drawer-body mb-2 md:mb-0">
+          <ul class="nav navbar-nav ms-auto gap-3">
+            <li class="nav-item">
+              <a class="nav-link active" aria-current="page" href="#">Home</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#">Portfolio</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#">Services</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#">Blog</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#">Contact</a>
+            </li>
+          </ul>
+        </div>
+      </dialog>
     </div>
-    <ul class="nav nav-underline category-nav">
-  <li class="nav-item">
-    <a class="nav-link active" aria-current="page" href="#">All Items</a>
-  </li>
-  <li class="nav-item">
-    <a class="nav-link" href="#">Furniture</a>
-  </li>
-  <li class="nav-item">
-    <a class="nav-link" href="#">Lighting</a>
-  </li> 
-   <li class="nav-item">
-    <a class="nav-link" href="#">Textiles</a>
-  </li> 
-    <li class="nav-item">
-      <a class="nav-link" href="#">Decor</a>
-       <li class="nav-item">
-    <a class="nav-link" href="#">Sale</a>
-  </li> 
-</ul>
-  </header>
-  <div class="catalog-container">
-  <main>
-<section class="product-card">
-  <div class="product-image">
-    <span class="badge">-20%</span>
-  </div>
-  <div class="product-body">
-    <p class="product-category">Furniture</p>
-    <h4 class="product-title">Industrial Coffee Table</h4>
-    <div class="product-price"><del>$299</del> <strong>$239</strong></div>
-    <p class="product-rating">★★★★☆ <span>(24)</span></p>
-    <a href="#" class="product-button">Add to Cart</a>
-  </div>
-</section>
+  </nav>
+</header>
+    <main>
+      <div class="up">
+        <h1 style="text-align: Center;">We Create Amazing Digital Experiences</h1>
+        <p>Innovative solutions for your business needs</p>
+        <div class="buttons">
+        <button type="button" class="btn-solid theme-inverse">Inverse</button>
+        <button type="button" class="btn-outline theme-inverse">Inverse</button>
+        </div>
+      </div>
+      <div class="numbers">
+        <div class="number"><h3>250+</h3><p>Projects Completed</p></div>
+        <div class="number"><h3>250+</h3><p>Projects Completed</p></div>
+        <div class="number"><h3>250+</h3><p>Projects Completed</p></div>
+        <div class="number"><h3>250+</h3><p>Projects Completed</p></div>
+      </div>
+     <section class="our_services">
+    <h1>Our Services</h1>
+    <p>We offer comprehensive solutions for your digital needs</p>
 
-<section class="product-card">
-  <div class="product-image"></div>
-  <div class="product-body">
-    <p class="product-category">Lighting</p>
-    <h4 class="product-title">Minimalist Floor Lamp</h4>
-    <div class="product-price"><strong>$149</strong></div>
-    <p class="product-rating">★★★★★ <span>(18)</span></p>
-    <a href="#" class="product-button">Add to Cart</a>
-  </div>
-</section>
+    <div class="cards">
+      <div class="card">
+        <div class="card-body">
+          <div class="card-icon">🖥️</div>
+          <h4 class="card-title">Web Design</h4>
+          <p class="card-text">Custom websites tailored to your brand identity and business goals.</p>
+        </div>
+      </div>
 
-<section class="product-card">
-  <div class="product-image">
-    <span class="badge">New</span>
-  </div>
-  <div class="product-body">
-    <p class="product-category">Textiles</p>
-    <h4 class="product-title">Wool Blend Throw</h4>
-    <div class="product-price"><strong>$89</strong></div>
-    <p class="product-rating">★★★★☆ <span>(12)</span></p>
-    <a href="#" class="product-button">Add to Cart</a>
-  </div>
-</section>
+      <div class="card">
+        <div class="card-body">
+          <div class="card-icon">📱</div>
+          <h4 class="card-title">Mobile Apps</h4>
+          <p class="card-text">iOS and Android applications with intuitive user interfaces.</p>
+        </div>
+      </div>
 
-<section class="product-card">
-  <div class="product-image">
-    <span class="badge">-15%</span>
-  </div>
-  <div class="product-body">
-    <p class="product-category">Furniture</p>
-    <h4 class="product-title">Modern Bookshelf</h4>
-    <div class="product-price"><del>$199</del> <strong>$169</strong></div>
-    <p class="product-rating">★★★★★ <span>(31)</span></p>
-    <a href="#" class="product-button">Add to Cart</a>
-  </div>
-</section>
+      <div class="card">
+        <div class="card-body">
+          <div class="card-icon">📊</div>
+          <h4 class="card-title">Digital Marketing</h4>
+          <p class="card-text">Strategies to increase your online presence and conversions.</p>
+        </div>
+      </div>
 
-<section class="product-card">
-  <div class="product-image"></div>
-  <div class="product-body">
-    <p class="product-category">Decor</p>
-    <h4 class="product-title">Ceramic Vase Set</h4>
-    <div class="product-price"><strong>$59</strong></div>
-    <p class="product-rating">★★★★★ <span>(31)</span></p>
-    <a href="#" class="product-button">Add to Cart</a>
+      <div class="card">
+        <div class="card-body">
+          <div class="card-icon">🛒</div>
+          <h4 class="card-title">E-commerce</h4>
+          <p class="card-text">Complete online store solutions with secure payment systems.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+<div class="our_clients">
+  <h3>What Our Clients Say</h3>
+  <div class="cards">
+  <div class="card">
+    <div class="card-body">
+      <p class="card-text">"The team delivered exceptional results beyond our expectations."</p>
+      <h4 class="card-title">Sarah Johnson</h4>
+      <h5>CEO, TechSolutions</h5>
+    </div>
   </div>
-</section>
-
-<section class="product-card">
-  <div class="product-image">
-    <span class="badge">Sale</span>
+  <div class="card">
+    <div class="card-body">
+      <p class="card-text">"The team delivered exceptional results beyond our expectations."</p>
+      <h4 class="card-title">Sarah Johnson</h4>
+      <h5>CEO, TechSolutions</h5>
+    </div>
   </div>
-  <div class="product-body">
-    <p class="product-category">Furniture</p>
-    <h4 class="product-title">Leather Armchair</h4>
-    <div class="product-price"><del>$599</del> <strong>$499</strong></div>
-    <p class="product-rating">★★★★☆ <span>(27)</span></p>
-    <a href="#" class="product-button">Add to Cart</a>
+</div>
+</div>
+     <div class="our_team">
+  <h2>Meet Our Team</h2>
+  <div class="round">
+    <div class="element">
+      <div class="circle"></div>
+      <strong>Alex Turner</strong>
+      <p>Creative Director</p>
+    </div>
+    <div class="element">
+      <div class="circle"></div>
+      <strong>Alex Turner</strong>
+      <p>Creative Director</p>
+    </div>
+    <div class="element">
+      <div class="circle"></div>
+      <strong>Alex Turner</strong>
+      <p>Creative Director</p>
+    </div>
   </div>
-</section>
-
-<section class="product-card">
-  <div class="product-image">
-    <span class="badge">New</span>
-  </div>
-  <div class="product-body">
-    <p class="product-category">Lighting</p>
-    <h4 class="product-title">Modern Table Lamp</h4>
-    <div class="product-price"><strong>$119</strong></div>
-    <p class="product-rating">★★★★★ <span>(16)</span></p>
-    <a href="#" class="product-button">Add to Cart</a>
-  </div>
-</section>
-
-<section class="product-card">
-  <div class="product-image"></div>
-  <div class="product-body">
-    <p class="product-category">Textiles</p>
-    <h4 class="product-title">Cotton Cushion Set</h4>
-    <div class="product-price"><strong>$45</strong></div>
-    <p class="product-rating">★★★★☆ <span>(22)</span></p>
-    <a href="#" class="product-button">Add to Cart</a>
-  </div>
-</section>
-
-<section class="product-card">
-  <div class="product-image">
-    <span class="badge">-10%</span>
-  </div>
-  <div class="product-body">
-    <p class="product-category">Decor</p>
-    <h4 class="product-title">Wooden Wall Clock</h4>
-    <div class="product-price"><del>$79</del> <strong>$71</strong></div>
-    <p class="product-rating">★★★★★ <span>(19)</span></p>
-    <a href="#" class="product-button">Add to Cart</a>
-  </div>
-</section>
+</div>
+     <div class="ready">
+      <h2>Ready to Start Your Project?</h2>
+      <h4>Contact us today for a free consultation</h4>
+      <button type="button" class="btn-solid theme-inverse">Inverse</button>
+    </div>
   </main>
-  <aside>
-<h3 class="text-center text-md-start">Filters</h3>
-<div class="form-field">
-  <input class="radio" name="radios" type="radio" id="radioLabel1" />
-  <label for="radioLabel1">First example radio</label>
-</div>
-<div class="form-field">
-  <input class="radio" name="radios" type="radio" id="radioLabel2" />
-  <label for="radioLabel2">Second example radio</label>
-</div>
-<div class="form-field">
-  <input class="radio" name="radios" type="radio" id="radioLabel3" />
-  <label for="radioLabel3">First example radio</label>
-</div>
-<div class="form-field">
-  <input class="radio" name="radios" type="radio" id="radioLabel4" />
-  <label for="radioLabel4">First example radio</label>
-</div>
-<label for="range1" class="form-label">Example range</label>
-<div class="form-range">
-  <input type="range" class="form-range-input" id="range1">
-</div>
-<div class="form-field">
-  <input class="radio" name="radios" type="radio" id="radioLabel5" />
-  <label for="radioLabel5">First example radio</label>
-</div>
-<div class="form-field">
-  <input class="radio" name="radios" type="radio" id="radioLabel6" />
-  <label for="radioLabel6">Second example radio</label>
-</div>
-<button type="button" class="btn-solid theme-primary">Primary</button>
-<button type="button" class="btn-solid theme-secondary">Secondary</button>
-</aside>
-</div>
-<footer>
 
-<footer class="site-footer">
-    <div class="footer-top">
+  <footer class="footer">
+    <div class="footer-container">
       <div class="footer-col">
-        <h4 class="footer-heading">Shop</h4>
-        <ul class="footer-list">
-          <li><a href="#">New Arrivals</a></li>
-          <li><a href="#">Best Sellers</a></li>
-          <li><a href="#">Gift Cards</a></li>
+        <h3 class="footer-logo">Creative</h3>
+        <p class="footer-desc">Innovative digital solutions for modern businesses.</p>
+      </div>
+
+      <div class="footer-col">
+        <h4 class="footer-title">Quick Links</h4>
+        <ul class="footer-links">
+          <li><a href="#">Home</a></li>
+          <li><a href="#">Services</a></li>
+          <li><a href="#">Portfolio</a></li>
+          <li><a href="#">Contact</a></li>
         </ul>
       </div>
 
       <div class="footer-col">
-        <h4 class="footer-heading">Customer Service</h4>
-        <ul class="footer-list">
-          <li><a href="#">Shipping Info</a></li>
-          <li><a href="#">Returns</a></li>
-          <li><a href="#">Contact Us</a></li>
-        </ul>
-      </div>
-
-      <div class="footer-col">
-        <h4 class="footer-heading">About Us</h4>
-        <ul class="footer-list">
-          <li><a href="#">Our Story</a></li>
-          <li><a href="#">Sustainability</a></li>
-          <li><a href="#">Careers</a></li>
-        </ul>
+        <h4 class="footer-title">Contact Us</h4>
+        <p class="footer-contact">hello@creative.com</p>
+        <p class="footer-contact">+1 (555) 123-4567</p>
       </div>
     </div>
 
-    <p class="footer-copy">2025 © Urban Decor. All rights reserved.</p>
+    <div class="footer-bottom">
+      <p>© 2023 Creative. All rights reserved.</p>
+    </div>
   </footer>
+</div>
+
 </body>
+</html>
